@@ -1,9 +1,9 @@
-import { Button } from "@/components/ui/button";
+
 const Page = () => {
-    return(
-        <Button>
-            <h1>Click Me</h1>
-        </Button>
+    return (
+        <div>
+            <h1>Hello World</h1>
+        </div>
     );
 }
 
